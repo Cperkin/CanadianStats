@@ -471,7 +471,6 @@ ATGL|Alpha Technology Group Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ATHE|Alterity Therapeutics Limited - American Depositary Shares|S|N|N|100|N|N
 ATHR|Aether Holdings, Inc. - Common Stock|S|N|D|100|N|N
 ATLC|Atlanticus Holdings Corporation - Common Stock|Q|N|N|100|N|N
-ATLCL|Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026|G|N|N|100|N|N
 ATLCP|Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share|Q|N|N|100|N|N
 ATLCZ|Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029|G|N|N|100|N|N
 ATLO|Ames National Corporation - Common Stock|S|N|N|100|N|N
@@ -1008,7 +1007,6 @@ CDNA|CareDx, Inc. - Common Stock|G|N|N|100|N|N
 CDNL|Cardinal Infrastructure Group Inc. - Class A Common Stock|Q|N|N|100|N|N
 CDNS|Cadence Design Systems, Inc. - Common Stock|Q|N|N|40|N|N
 CDRO|Codere Online Luxembourg, S.A. - Ordinary Shares|S|N|N|100|N|N
-CDROW|Codere Online Luxembourg, S.A. - Warrants|S|N|N|100|N|N
 CDT|CDT Equity Inc. - Common Stock|S|N|N|100|N|N
 CDTG|CDT Environmental Technology Investment Holdings Limited - ordinary shares|S|N|N|100|N|N
 CDTTW|CDT Equity Inc. - Warrant|S|N|N|100|N|N
@@ -1694,7 +1692,7 @@ EVOXU|Evolution Global Acquisition Corp - Units|G|N|N|100|N|N
 EVOXW|Evolution Global Acquisition Corp - Warrants|G|N|N|100|N|N
 EVPF|Eaton Vance Preferred Securities and Income ETF|G|N|N|100|Y|N
 EVRG|Evergy, Inc. - Common Stock|Q|N|N|100|N|N
-EVRL|Everli Global Holdings - Class A Ordinary Shares|G|N|N|100|N|N
+EVRL|Everli Global Holdings - Class A Common Stock|G|N|N|100|N|N
 EVRLW|Everli Global Holdings - Warrant|S|N|N|100|N|N
 EVSD|Eaton Vance Short Duration Income ETF|G|N|N|100|Y|N
 EVYM|Eaton Vance High Income Municipal ETF|G|N|N|100|Y|N
@@ -3792,7 +3790,6 @@ PBCS|Portfolio Building Block World Consumer Staples ETF|G|N|N|100|Y|N
 PBEU|Portfolio Building Block European Banks Index ETF|G|N|N|100|Y|N
 PBFS|Pioneer Bancorp, Inc. - Common Stock|S|N|N|100|N|N
 PBHC|Pathfinder Bancorp, Inc. - Common Stock|S|N|N|100|N|N
-PBK|PowerBank Corporation - Common Stock|S|N|D|100|N|N
 PBLS|Parabilis Medicines, Inc. - Common Stock|Q|N|N|100|N|N
 PBM|Psyence Biomedical Ltd. - Common Shares|S|N|N|100|N|N
 PBMWW|Psyence Biomedical Ltd. - Warrant|S|N|N|100|N|N
@@ -3954,6 +3951,7 @@ PONOR|Pono Capital Four, Inc. - Rights|G|N|N|100|N|N
 PONOU|Pono Capital Four, Inc. - Units|G|N|N|100|N|N
 PONY|Pony AI Inc. - American Depositary Shares|Q|N|N|100|N|N
 POOL|Pool Corporation - Common Stock|Q|N|N|100|N|N
+POWB|PowerBank Corporation - Common Stock|S|N|D|100|N|N
 POWI|Power Integrations, Inc. - Common Stock|Q|N|N|100|N|N
 POWL|Powell Industries, Inc. - Common Stock|Q|N|N|100|N|N
 POWW|Outdoor Holding Company - Common Stock|S|N|N|100|N|N
@@ -5607,4 +5605,4 @@ ZXZZT|NASDAQ TEST STOCK|G|Y|N|100|N|N
 ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1127202621:33|||||||
+File Creation Time: 1130202618:01|||||||
