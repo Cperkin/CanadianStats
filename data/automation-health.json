@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-01T00:02:49.539Z",
+  "generatedAt": "2026-12-02T08:59:13.936Z",
   "status": "healthy",
   "freshness": {
-    "universeUpdatedAt": "2026-12-01T00:02:44.754Z",
+    "universeUpdatedAt": "2026-12-02T08:59:09.031Z",
     "universeAgeHours": 0,
-    "top20UpdatedAt": "2026-12-01T00:02:49.505Z",
+    "top20UpdatedAt": "2026-12-02T08:59:13.891Z",
     "top20AgeHours": 0
   },
   "counts": {
-    "universeCount": 6326,
+    "universeCount": 6320,
     "scoredCount": 0,
     "displayedTopCount": 20
   },
   "budget": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "top20Used": 10,
     "top20Limit": 200,
     "trackedUsed": 0,

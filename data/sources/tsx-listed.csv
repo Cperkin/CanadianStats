@@ -668,16 +668,20 @@ DAMG,Desjardins Absolute Return Global Equity Markets ETF,TSX
 DACU,Desjardins Active Canadian Bond Universe ETF,TSX
 DMEU,Desjardins American Equity Index ETF,TSX
 DMID,Desjardins American Mid Cap Equity Index ETF,TSX
+DJBL,Desjardins Balanced ETF,TSX
 DCBC,Desjardins Canadian Corporate Bond Index ETF,TSX
 DMEC,Desjardins Canadian Equity Index ETF,TSX
 DACL,Desjardins Canadian Equity Leaders ETF,TSX
 DCP,Desjardins Canadian Preferred Share Index ETF,TSX
 DCS,Desjardins Canadian Short Term Bond Index ETF,TSX
 DCU,Desjardins Canadian Universe Bond Index ETF,TSX
+DJCN,Desjardins Conservative ETF,TSX
 DMEE,Desjardins Emerging Markets Equity Index ETF,TSX
+DJEQ,Desjardins Equity ETF,TSX
 DGGB,Desjardins Global Government Bond Index ETF,TSX
 DGLM,Desjardins Global Macro ETF,TSX
 DAGL,Desjardins Global Opportunities ETF,TSX
+DJGR,Desjardins Growth ETF,TSX
 DMEI,Desjardins International Equity Index ETF,TSX
 DANC,Desjardins Market Neutral ETF,TSX
 DMQC,Desjardins Quebec Equity ETF,TSX
@@ -691,6 +695,7 @@ DRFU,Desjardins RI Multifactor American Equity ETF,TSX
 DRFC,Desjardins RI Multifactor Canadian Equity ETF,TSX
 DRFE,Desjardins RI Multifactor Emerging Markets Equity ETF,TSX
 DRFD,Desjardins RI Multifactor International Equity ETF,TSX
+DUHY,Desjardins US High Yield Bond Index ETF,TSX
 DUIG,Desjardins US Investment Grade Corporate Bond Index ETF,TSX
 DXT,Dexterra Group Inc.,TSX
 DRT,DIRTT Environmental Solutions Ltd.,TSX
@@ -995,8 +1000,8 @@ AGGX,Global X Canadian Universe Bond Index ETF,TSX
 HSAV,Global X Cash Maximizer Corporate Class ETF,TSX
 CHQQ,Global X China Hang Seng TECH Index ETF,TSX
 HCON,Global X Conservative Asset Allocation ETF,TSX
+COPX,Global X Copper Miners Index ETF,TSX
 CPCC,Global X Copper Producer Equity Covered Call ETF,TSX
-COPP,Global X Copper Producers Index ETF,TSX
 HUC,Global X Crude Oil ETF,TSX
 SHLD,Global X Defence Tech Index ETF,TSX
 HXEM,Global X Emerging Markets Equity Index Corporate Class ETF,TSX
@@ -1019,7 +1024,7 @@ BKCC,Global X Equal Weight Canadian Bank Covered Call ETF,TSX
 HEWB,Global X Equal Weight Canadian Banks Index Corporate Class ETF,TSX
 HBNK,Global X Equal Weight Canadian Banks Index ETF,TSX
 MART,Global X Equal Weight Canadian Groceries & Staples Index ETF,TSX
-SAFE,Global X Equal Weight Canadian Insurance Index ETF,TSX
+SAFE,Global X Equal Weight Canadian Life Insurance Index ETF,TSX
 NRGY,Global X Equal Weight Canadian Oil & Gas Index ETF,TSX
 PPLN,Global X Equal Weight Canadian Pipelines Index ETF,TSX
 HCRE,Global X Equal Weight Canadian REITs Index Corporate Class ETF,TSX
@@ -1044,7 +1049,7 @@ INOC,Global X Inovestor Canadian Equity Index ETF,TSX
 HXDM,Global X Intl Developed Markets Equity Index Corporate Class ETF,TSX
 KORX,Global X Korea KOSPI 200 Index ETF,TSX
 HLPR,Global X Laddered Canadian Preferred Share Index Corporate Class ETF,TSX
-HLIT,Global X Lithium Producers Index ETF,TSX
+LITX,Global X Lithium & Battery Tech Index ETF,TSX
 PAYL,Global X Long-Term Government Bond Premium Yield ETF,TSX
 LPAY,Global X Long-Term U.S. Treasury Premium Yield ETF,TSX
 HMMJ,Global X Marijuana Life Sciences Index ETF,TSX
@@ -1056,7 +1061,7 @@ QQQX,Global X Nasdaq-100 Index ETF,TSX
 HUN,Global X Natural Gas ETF,TSX
 NVDP,Global X NVIDIA PowerStock ETF,TSX
 NYSX,Global X NYSE 100 Index ETF,TSX
-RBOT,Global X Robotics & AI Index ETF,TSX
+BOTZ,Global X Robotics & Artificial Intelligence Index ETF,TSX
 HSH,Global X S&P 500 CAD Hedged Index Corporate Class ETF,TSX
 USCC,Global X S&P 500 Covered Call ETF,TSX
 HXS,Global X S&P 500 Index Corporate Class ETF,TSX
@@ -1081,7 +1086,7 @@ TSLP,Global X Tesla PowerStock ETF,TSX
 TOKN,Global X Tokenization Ecosystem Index ETF,TSX
 PAVE,Global X U.S. Infrastructure Development Index ETF,TSX
 URCC,Global X Uranium Covered Call ETF,TSX
-HURA,Global X Uranium Index ETF,TSX
+URA,Global X Uranium Index ETF,TSX
 HTB,Global X US 7-10 Year Treasury Bond Index Corporate Class ETF,TSX
 DLR,Global X US Dollar Currency ETF,TSX
 HULC,Global X US Large Cap Index Corporate Class ETF,TSX
@@ -1452,7 +1457,6 @@ ISO,IsoEnergy Ltd.,TSX
 IE,Ivanhoe Electric Inc.,TSX
 IVN,Ivanhoe Mines Ltd.,TSX
 JAG,Jaguar Mining Inc.,TSX
-JWEL,Jamieson Wellness Inc.,TSX
 JFS.UN,JFT Strategies Fund,TSX
 JNJ,Johnson & Johnson CDR (CAD Hedged),TSX
 JOY,Journey Energy Inc.,TSX
@@ -1745,6 +1749,7 @@ NEO,Neo Performance Materials Inc.,TSX
 NSTL,Nestlé CDR (CAD Hedged),TSX
 NFLX,Netflix CDR (CAD Hedged),TSX
 AIAI,NetraMark Holdings Inc.,TSX
+NAU,NevGold Corp.,TSX
 NFGC,New Found Gold Corp.,TSX
 NUAG,New Pacific Metals Corp.,TSX
 NXE,NexGen Energy Ltd.,TSX
@@ -2301,6 +2306,7 @@ VEF,Vanguard FTSE Developed All Cap Ex U.S. Index ETF (CAD-hedged),TSX
 VA,Vanguard FTSE Developed Asia Pacific All Cap Index ETF,TSX
 VE,Vanguard FTSE Developed Europe All Cap Index ETF,TSX
 VIDY,Vanguard FTSE Developed ex North America High Dividend Yield Index ETF,TSX
+VEM,Vanguard FTSE Emerging Markets All Cap Index Direct ETF,TSX
 VEE,Vanguard FTSE Emerging Markets All Cap Index ETF,TSX
 VXC,Vanguard FTSE Global All Cap ex Canada Index ETF,TSX
 VCOR,Vanguard Global Core-Plus Bond ETF,TSX
