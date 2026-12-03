@@ -162,6 +162,7 @@ CFOU,BetaPro S&P/TSX Capped Financials 2x Daily Bull ETF,TSX
 SLVD,BetaPro Silver -2x Daily Bear ETF,TSX
 SLVU,BetaPro Silver 2x Daily Bull ETF,TSX
 BOIL,Beyond Oil Ltd.,TSX
+BGG,BG Gold Corporation,TSX
 BNK,Big Banc Split Corp.,TSX
 PRM,Big Pharma Split Corp.,TSX
 BR,Big Rock Brewery Inc.,TSX
@@ -377,7 +378,8 @@ BAAA,Brompton Wellington Square AAA CLO ETF,TSX
 BBBB,Brompton Wellington Square Investment Grade CLO ETF,TSX
 BAM,Brookfield Asset Management Ltd.,TSX
 BBUC,Brookfield Business Corporation,TSX
-BN,Brookfield Corporation,TSX
+BNCC,Brookfield Canada Corporation,TSX
+BN,Brookfield Corporation Ltd.,TSX
 BGI.UN,Brookfield Global Infrastructure Securities Income Fund,TSX
 BILP.PR.A,Brookfield Infrastructure L.P.,TSX
 BIP,Brookfield Infrastructure Partners Inc.,TSX
@@ -388,7 +390,6 @@ BPS.PR.A,Brookfield Property Split Corp.,TSX
 BEPC,Brookfield Renewable Corporation,TSX
 BEP.PR.M,Brookfield Renewable Partners L.P.,TSX
 BRF.PR.A,Brookfield Renewable Power Preferred Equity Inc.,TSX
-BNT,Brookfield Wealth Solutions Ltd.,TSX
 DOO,BRP Inc.,TSX
 BSRT.UN,BSR Real Estate Investment Trust,TSX
 BTB.DB.I,BTB Real Estate Investment Trust,TSX
@@ -1782,6 +1783,10 @@ NNRG,Ninepoint Energy Fund,TSX
 NRGI,Ninepoint Energy Income Fund,TSX
 EDHI,Ninepoint Enhanced Aerospace and Defense HighShares ETF,TSX
 ECHI,Ninepoint Enhanced Canadian HighShares ETF,TSX
+EUHI,Ninepoint Enhanced Canadian Utilities HighShares ETF,TSX
+EPHI,Ninepoint Enhanced Global Commodity Producers HighShares ETF,TSX
+EQHI,Ninepoint Enhanced Global Technology HighShares ETF,TSX
+EBHI,Ninepoint Enhanced U.S. Banks HighShares ETF,TSX
 USHI,Ninepoint Enhanced U.S. Equity HighShares ETF,TSX
 EGHI,Ninepoint Global All-in-One HighShares ETF,TSX
 INFR,Ninepoint Global Infrastructure Fund,TSX
