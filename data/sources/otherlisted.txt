@@ -180,12 +180,6 @@ AHLT|AHL Trend ETF|P|AHLT|Y|100|N|AHLT
 AHR|American Healthcare REIT, Inc. Common Stock|N|AHR|N|100|N|AHR
 AHRT|AH Realty Trust, Inc. Common Stock|N|AHRT|N|100|N|AHRT
 AHRT$A|AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock|N|AHRTpA|N|100|N|AHRT-A
-AHT|Ashford Hospitality Trust Inc Common Stock|N|AHT|N|100|N|AHT
-AHT$D|Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock|N|AHTpD|N|100|N|AHT-D
-AHT$F|Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock|N|AHTpF|N|100|N|AHT-F
-AHT$G|Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock|N|AHTpG|N|100|N|AHT-G
-AHT$H|Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock|N|AHTpH|N|100|N|AHT-H
-AHT$I|Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock|N|AHTpI|N|100|N|AHT-I
 AHYB|American Century Select High Yield ETF|P|AHYB|Y|100|N|AHYB
 AI|C3.ai, Inc. Class A Common Stock|N|AI|N|100|N|AI
 AIB|AIB Data Centers Inc. Common Stock|A|AIB|N|100|N|AIB
@@ -3719,7 +3713,7 @@ JETU|MAX Airlines 3X Leveraged ETNs|P|JETU|Y|100|N|JETU
 JFLI|JPMorgan Flexible Income ETF|P|JFLI|Y|100|N|JFLI
 JFLX|JPMorgan Flexible Debt ETF|P|JFLX|Y|100|N|JFLX
 JFR|Nuveen Floating Rate Income Fund Common Stock|N|JFR|N|100|N|JFR
-JGH|Nuveen Global High Income Fund Common Shares of Beneficial Interest|N|JGH|N|100|N|JGH
+JGH|Nuveen Global Credit Income Fund Common Shares of Beneficial Interest|N|JGH|N|100|N|JGH
 JGRO|JPMorgan Active Growth ETF|P|JGRO|Y|100|N|JGRO
 JGRW|Jensen Quality Growth ETF|P|JGRW|Y|100|N|JGRW
 JHAC|John Hancock Fundamental All Cap Core ETF|P|JHAC|Y|100|N|JHAC
@@ -4597,7 +4591,6 @@ MYE|Myers Industries, Inc. Common Stock|N|MYE|N|100|N|MYE
 MYI|Blackrock MuniYield Quality Fund III, Inc Common Stock|N|MYI|N|100|N|MYI
 MYLD|Cambria Micro and SmallCap Shareholder Yield ETF|Z|MYLD|Y|100|N|MYLD
 MYN|Blackrock MuniYield New York Quality Fund, Inc.Common Stock|N|MYN|N|100|N|MYN
-MYND|Mynd.ai, Inc. American Depositary Shares|A|MYND|N|100|N|MYND
 MYO|Myomo Inc. Common Stock|A|MYO|N|100|N|MYO
 MYY|ProShares Short MidCap400|P|MYY|Y|100|N|MYY
 MZYX|MOZAYYX Acquisition Corp. Class A Ordinary Shares|N|MZYX|N|100|N|MZYX
@@ -4607,7 +4600,7 @@ MZZ|ProShares UltraShort MidCap400|P|MZZ|Y|100|N|MZZ
 NABL|N-able, Inc. Common Stock|N|NABL|N|100|N|NABL
 NAC|Nuveen California Quality Municipal Income Fund|N|NAC|N|100|N|NAC
 NACP|Impact Shares NAACP Minority Empowerment ETF|P|NACP|Y|100|N|NACP
-NAD|Nuveen Quality Municipal Income Fund Common Stock|N|NAD|N|100|N|NAD
+NAD|Nuveen Municipal Income Fund Shares of Beneficial Interest|N|NAD|N|100|N|NAD
 NAIL|Direxion Daily Homebuilders & Supplies Bull 3X ETF|P|NAIL|Y|100|N|NAIL
 NAK|Northern Dynasty Minerals, Ltd. Common Stock|A|NAK|N|100|N|NAK
 NAN|Nuveen New York Quality Municipal Income Fund Common Stock|N|NAN|N|100|N|NAN
@@ -4657,7 +4650,7 @@ NDOW|Anydrus Advantage ETF|Z|NDOW|Y|100|N|NDOW
 NE|Noble Corporation plc A Ordinary Shares|N|NE|N|100|N|NE
 NE.A|Noble Corporation plc Tranche 2 Warrants|N|NE.WS.A|N|100|N|NE+A
 NE.W|Noble Corporation plc Tranche 1 Warrants|N|NE.WS|N|100|N|NE+
-NEA|Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01|N|NEA|N|100|N|NEA
+NEA|Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest|N|NEA|N|100|N|NEA
 NEAR|iShares Short Duration Bond Active ETF|Z|NEAR|Y|100|N|NEAR
 NEBX|Tradr 2X Long NBIS Daily ETF|Z|NEBX|Y|100|N|NEBX
 NECK|xETFs AI Bottlenecks ETF|P|NECK|Y|100|N|NECK
@@ -4739,7 +4732,7 @@ NMB|Simplify National Muni Bond ETF|P|NMB|Y|100|N|NMB
 NMBL|NovaTide Flexible Allocation ETF|P|NMBL|Y|100|N|NMBL
 NMCO|Nuveen Municipal Credit Opportunities Fund Common Shares|N|NMCO|N|100|N|NMCO
 NMG|Nouveau Monde Graphite Inc. Common Shares|N|NMG|N|100|N|NMG
-NMI|Nuveen Municipal Income Fund, Inc. Common Stock|N|NMI|N|100|N|NMI
+NMI|Nuveen Municipal High Income Fund, Inc. Common Stock|N|NMI|N|100|N|NMI
 NML|Neuberger Energy Infrastructure and Income Fund Inc. Common Stock|A|NML|N|100|N|NML
 NMM|Navios Maritime Partners LP Common Units Representing Limited Partner Interests|N|NMM|N|100|N|NMM
 NMR|Nomura Holdings Inc ADR American Depositary Shares|N|NMR|N|100|N|NMR
@@ -4770,7 +4763,7 @@ NOW|ServiceNow, Inc. Common Stock|N|NOW|N|100|N|NOW
 NOWX|Corgi NOW 2x Daily ETF|Z|NOWX|Y|100|N|NOWX
 NP|Neptune Insurance Holdings Inc. Class A Common Stock|N|NP|N|100|N|NP
 NPB|Northpointe Bancshares, Inc. Common Stock|N|NPB|N|100|N|NPB
-NPCT|Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest|N|NPCT|N|100|N|NPCT
+NPCT|Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest|N|NPCT|N|100|N|NPCT
 NPFD|Nuveen Variable Rate Preferred & Income Fund Common Shares|N|NPFD|N|100|N|NPFD
 NPFE|NPF Core Equity ETF|Z|NPFE|Y|100|N|NPFE
 NPK|National Presto Industries, Inc. Common Stock|N|NPK|N|100|N|NPK
@@ -7710,4 +7703,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1204202614:01||||||
+File Creation Time: 1204202621:32||||||

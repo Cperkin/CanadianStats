@@ -1033,7 +1033,7 @@ CEPV|Cantor Equity Partners V, Inc. - Class A Ordinary Shares|G|N|N|100|N|N
 CERS|Cerus Corporation - Common Stock|G|N|N|100|N|N
 CERT|Certara, Inc. - Common Stock|Q|N|N|100|N|N
 CETX|Cemtrex Inc. - Common Stock|S|N|N|100|N|N
-CETY|Clean Energy Technologies, Inc. - Common Stock|S|N|N|100|N|N
+CETY|Clean Energy Technologies, Inc. - Common Stock|S|N|E|100|N|N
 CEVA|CEVA, Inc. - Common Stock|Q|N|N|100|N|N
 CFA|VictoryShares US 500 Volatility Wtd ETF|G|N|N|100|Y|N
 CFBK|CF Bankshares Inc. - Common Stock|S|N|N|100|N|N
@@ -1729,7 +1729,7 @@ FABC|Fabric.AI, Inc. - Common Stock|S|N|N|100|N|N
 FAC|Factorial Energy Inc. - Class A Common Stock|G|N|N|100|N|N
 FACT|FACT II Acquisition Corp. - Class A Ordinary Shares|G|N|N|100|N|N
 FACTU|FACT II Acquisition Corp. - Unit|G|N|N|100|N|N
-FACTW|FACT II Acquisition Corp. - Warrant|G|N|N|100|N|N
+FACTW|FACT II Acquisition Corp. - Warrant|G|N|D|100|N|N
 FACWW|Factorial Energy Inc. - Warrant|G|N|N|100|N|N
 FAD|First Trust Multi Cap Growth AlphaDEX Fund|G|N|N|100|Y|N
 FALN|iShares Fallen Angels USD Bond ETF|G|N|N|100|Y|N
@@ -1747,7 +1747,7 @@ FBIZ|First Business Financial Services, Inc. - Common Stock|Q|N|N|100|N|N
 FBL|GraniteShares 2x Long META Daily ETF|G|N|N|100|Y|N
 FBLA|FB Bancorp, Inc. - Common Stock|S|N|N|100|N|N
 FBLG|FibroBiologics, Inc. - Common Stock|S|N|D|100|N|N
-FBLLU|Football Manager SPAC Inc. - Units|G|N|N|100|N|N
+FBLLU|Football Manager SPAC Inc. - Units|S|N|N|100|N|N
 FBNC|First Bancorp - Common Stock|Q|N|N|100|N|N
 FBOT|Fidelity Disruptive Automation ETF|G|N|N|100|Y|N
 FBYD|Falcon's Beyond Global, Inc. - Class A Common Stock|G|N|N|100|N|N
@@ -1971,7 +1971,7 @@ FTHA|Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares|G|N|N|10
 FTHAU|Forefront Tech Holdings Acquisition Corp - Unit|G|N|N|100|N|N
 FTHAW|Forefront Tech Holdings Acquisition Corp - Warrant|G|N|N|100|N|N
 FTHI|First Trust BuyWrite Income ETF|G|N|N|100|Y|N
-FTHM|Fathom Holdings Inc. - Common Stock|S|N|D|100|N|N
+FTHM|Fathom Holdings Inc. - Common Stock|S|N|N|100|N|N
 FTLF|FitLife Brands, Inc. - Common Stock|S|N|N|100|N|N
 FTNT|Fortinet, Inc. - Common Stock|Q|N|N|100|N|N
 FTQI|First Trust Nasdaq BuyWrite Income ETF|G|N|N|100|Y|N
@@ -2130,7 +2130,7 @@ GLRE|Greenlight Reinsurance, Ltd. - Class A Ordinary Shares|Q|N|N|100|N|N
 GLSI|Greenwich LifeSciences, Inc. - Common stock|S|N|N|100|N|N
 GLUE|Monte Rosa Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
 GLWG|Leverage Shares 2X Long GLW Daily ETF|G|N|N|100|Y|N
-GLXG|Galaxy Payroll Group Limited - Class A Ordinary Shares|S|N|N|100|N|N
+GLXG|Galaxy Payroll Group Limited - Class A Ordinary Shares|S|N|D|100|N|N
 GLXY|Galaxy Digital Inc. - Class A common stock|Q|N|N|100|N|N
 GM|General Motors Company - Common Stock|Q|N|N|100|N|N
 GMAB|Genmab A/S - American Depositary Shares|Q|N|N|100|N|N
@@ -2681,7 +2681,7 @@ IVVD|Invivyd, Inc. - Common Stock|G|N|D|100|N|N
 IXHL|Incannex Healthcare Inc. - Common Stock|S|N|N|100|N|N
 IXUS|iShares Core MSCI Total International Stock ETF|G|N|N|100|Y|N
 IZEA|IZEA Worldwide, Inc. - Common Stock|S|N|N|100|N|N
-IZM|ICZOOM Group Inc. - Class A Ordinary Shares|S|N|E|100|N|N
+IZM|ICZOOM Group Inc. - Class A Ordinary Shares|S|N|H|100|N|N
 JACK|Jack In The Box Inc. - Common Stock|Q|N|N|100|N|N
 JAGX|Jaguar Health, Inc. - Common Stock|S|N|D|100|N|N
 JAKK|JAKKS Pacific, Inc. - Common Stock|Q|N|N|100|N|N
@@ -3468,7 +3468,7 @@ NOEMR|CO2 Energy Transition Corp. - Right|S|N|N|100|N|N
 NOEMU|CO2 Energy Transition Corp. - Unit|S|N|N|100|N|N
 NOEMW|CO2 Energy Transition Corp. - Warrant|S|N|N|100|N|N
 NOMA|NOMADAR Corp. - Class A Common Stock|S|N|N|100|N|N
-NORD|Nordicus Partners Corporation - Common Stock|S|N|E|100|N|N
+NORD|Nordicus Partners Corporation - Common Stock|S|N|N|100|N|N
 NOVT|Novanta Inc. - Common Shares|Q|N|N|100|N|N
 NOVTU|Novanta Inc. - Tangible Equity Units|Q|N|N|100|N|N
 NOWL|GraniteShares 2x Long NOW Daily ETF|G|N|N|100|Y|N
@@ -3677,7 +3677,7 @@ OPI|Office Properties Income Trust - Common shares of beneficial interest|S|N|N|
 OPK|Opko Health, Inc. - Common Stock|Q|N|N|100|N|N
 OPNW|OpenWorld, Inc. - Common Stock|S|N|D|100|N|N
 OPPJ|WisdomTree Japan Opportunities Fund|G|N|N|100|Y|N
-OPRA|Opera Limited - American Depositary Shares|Q|N|N|100|N|N
+OPRA|Opera Limited - Ordinary Shares|Q|N|N|100|N|N
 OPRT|Oportun Financial Corporation - common stock|Q|N|N|100|N|N
 OPRX|OptimizeRx Corporation - Common Stock|S|N|N|100|N|N
 OPTH|Optimi Health Corp. - Common Shares|S|N|N|100|N|N
@@ -4334,9 +4334,9 @@ RRGB|Red Robin Gourmet Burgers, Inc. - Common Stock|Q|N|N|100|N|N
 RRR|Red Rock Resorts, Inc. - Class A Common Stock|Q|N|N|100|N|N
 RSSS|Research Solutions, Inc - Common Stock|S|N|N|100|N|N
 RSVR|Reservoir Media, Inc.. - Common Stock|G|N|N|100|N|N
-RTAC|Renatus Tactical Acquisition Corp I - Class A Ordinary Shares|G|N|D|100|N|N
-RTACU|Renatus Tactical Acquisition Corp I - Unit|G|N|D|100|N|N
-RTACW|Renatus Tactical Acquisition Corp I - Warrant|G|N|D|100|N|N
+RTAC|Renatus Tactical Acquisition Corp I - Class A Ordinary Shares|G|N|N|100|N|N
+RTACU|Renatus Tactical Acquisition Corp I - Unit|G|N|N|100|N|N
+RTACW|Renatus Tactical Acquisition Corp I - Warrant|G|N|N|100|N|N
 RTB|RTB Digital, Inc. - Common Stock|S|N|N|100|N|N
 RTH|VanEck Retail ETF|G|N|N|40|Y|N
 RTHY|F/m Long-Term Treasury Inflation-Protected Security (TIPS) ETF|G|N|N|100|Y|N
@@ -4667,7 +4667,7 @@ SPSC|SPS Commerce, Inc. - Common Stock|Q|N|N|100|N|N
 SPT|Sprout Social, Inc - Class A Common Stock|S|N|N|100|N|N
 SPTX|Seaport Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
 SPWH|Sportsman's Warehouse Holdings, Inc. - Common Stock|Q|N|N|100|N|N
-SPWR|SunPower Inc. - Common Stock|G|N|H|100|N|N
+SPWR|SunPower Inc. - Common Stock|G|N|E|100|N|N
 SPWRW|SunPower Inc. - Warrant|S|N|E|100|N|N
 SPXD|Xtrackers S&P 500 Diversified Sector Weight ETF|G|N|N|100|Y|N
 SPYQ|Tradr 2X Long SPY Quarterly ETF|G|N|N|100|Y|N
@@ -4779,7 +4779,7 @@ SWVL|Swvl Holdings Corp - Ordinary Shares|S|N|N|100|N|N
 SWVLW|Swvl Holdings Corp - Warrant|S|N|N|100|N|N
 SXTC|China SXT Pharmaceuticals, Inc. - Class A Ordinary Shares|S|N|N|100|N|N
 SXTP|60 Degrees Pharmaceuticals, Inc. - Common Stock|S|N|D|100|N|N
-SXTPW|60 Degrees Pharmaceuticals, Inc. - Warrant|S|N|N|100|N|N
+SXTPW|60 Degrees Pharmaceuticals, Inc. - Warrant|S|N|D|100|N|N
 SY|So-Young International Inc. - American Depository Shares|S|N|N|100|N|N
 SYBT|Stock Yards Bancorp, Inc. - Common Stock|Q|N|N|100|N|N
 SYM|Symbotic Inc. - Class A Common Stock|G|N|N|100|N|N
@@ -4958,7 +4958,7 @@ TORO|Toro Corp. - Common Shares|S|N|N|100|N|N
 TOUR|Tuniu Corporation - American Depositary Shares|S|N|N|100|N|N
 TOWN|Towne Bank - Common Stock|Q|N|N|100|N|N
 TOYO|TOYO Co., Ltd - Ordinary Shares|S|N|N|100|N|N
-TPCS|TechPrecision Corporation - Common stock|S|N|E|100|N|N
+TPCS|TechPrecision Corporation - Common stock|S|N|N|100|N|N
 TPG|TPG Inc. - Class A Common Stock|Q|N|N|100|N|N
 TPGXL|TPG Inc. - 6.950% Fixed-Rate Junior Subordinated Notes due 2064|G|N|N|100|N|N
 TPLS|Thornburg Core Plus Bond ETF|G|N|N|100|Y|N
@@ -5603,4 +5603,4 @@ ZXZZT|NASDAQ TEST STOCK|G|Y|N|100|N|N
 ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1204202614:01|||||||
+File Creation Time: 1204202621:32|||||||
