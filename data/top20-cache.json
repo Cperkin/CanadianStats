@@ -1,10 +1,10 @@
 {
   "meta": {
-    "lastUpdatedAt": "2026-12-08T22:22:33.792Z",
+    "lastUpdatedAt": "2026-12-10T01:28:50.586Z",
     "source": "custom-universe-cache",
-    "universeCount": 6321,
+    "universeCount": 6320,
     "scoredCount": 0,
-    "budgetUsed": 20,
+    "budgetUsed": 10,
     "budgetLimit": 200,
     "status": "Partial Top 20 update with 10 non-rate-limit fetch errors."
   },
