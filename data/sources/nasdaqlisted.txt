@@ -1414,6 +1414,7 @@ DHCNI|Diversified Healthcare Trust  - 5.625% Senior Notes due 2042|Q|N|N|100|N|N
 DHCNL|Diversified Healthcare Trust  - 6.25% Senior Notes Due 2046|Q|N|N|100|N|N
 DIBS|1stdibs.com, Inc. - Common Stock|G|N|N|100|N|N
 DIOD|Diodes Incorporated - Common Stock|Q|N|N|100|N|N
+DIRT|Northern Trust Rare Earth & Critical Metals ETF|G|N|N|100|Y|N
 DIVD|Altrius Global Dividend ETF|G|N|N|100|Y|N
 DJCO|Daily Journal Corp. (S.C.) - Common Stock|S|N|N|40|N|N
 DJT|Trump Media & Technology Group Corp. - Common Stock|G|N|N|100|N|N
@@ -2246,6 +2247,7 @@ GVH|Globavend Holdings Limited - Ord Shares|S|N|N|100|N|N
 GVLE|Goldman Sachs Value Opportunities ETF|G|N|N|100|Y|N
 GWAV|Greenwave Technology Solutions, Inc. - Common Stock|S|N|N|100|N|N
 GWRS|Global Water Resources, Inc. - common stock|G|N|N|100|N|N
+GWTT|Northern Trust US Gigawatt ETF|G|N|N|100|Y|N
 GXAI|Gaxos.ai Inc. - Common Stock|S|N|D|100|N|N
 GXDW|Global X Dorsey Wright Thematic ETF|G|N|N|100|Y|N
 GYGY|Game Your Game, Inc. - Common Stock|S|N|D|100|N|N
@@ -5601,4 +5603,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1210202621:31|||||||
+File Creation Time: 1211202618:01|||||||
