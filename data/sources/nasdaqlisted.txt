@@ -2929,6 +2929,7 @@ LINE|Lineage, Inc. - Common Stock|Q|N|N|100|N|N
 LINK|Interlink Electronics, Inc. - Common Stock|S|N|N|100|N|N
 LINT|Direxion Daily INTC Bull 2X ETF|G|N|N|100|Y|N
 LIQT|LiqTech International, Inc. - Common Stock|S|N|D|100|N|N
+LIS|LIS Technologies Inc. - Common Stock|S|N|N|100|N|N
 LITE|Lumentum Holdings Inc. - Common Stock|Q|N|N|40|N|N
 LITP|Sprott Lithium Miners ETF|G|N|N|100|Y|N
 LITS|Lite Strategy, Inc. - Common Stock|S|N|N|100|N|N
@@ -5591,4 +5592,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1215202621:31|||||||
+File Creation Time: 1216202614:01|||||||

@@ -11,6 +11,7 @@ AAC|Ares Acquisition Corporation III Class A Ordinary Shares|N|AAC|N|100|N|AAC
 AAC.U|Ares Acquisition Corporation III Units, each consisting of one Class A ordinary share and one-tenth of one redeemable warrant|N|AAC.U|N|100|N|AAC=
 AAC.W|Ares Acquisition Corporation III Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50|N|AAC.WS|N|100|N|AAC+
 AADX|Applied Aerospace & Defense, Inc. Common Stock|N|AADX|N|100|N|AADX
+AAIB|Direxion AAPL Defined Income Boost ETF|Z|AAIB|Y|100|N|AAIB
 AAMI|Acadian Asset Management Inc. Common Stock|N|AAMI|N|100|N|AAMI
 AAOG|Leverage Shares 2X Long AAOI Daily ETF|Z|AAOG|Y|100|N|AAOG
 AAOX|Tradr 2X Long AAOI Daily ETF|Z|AAOX|Y|100|N|AAOX
@@ -272,6 +273,7 @@ AMH|American Homes 4 Rent Common Shares of Beneficial Interest|N|AMH|N|100|N|AMH
 AMH$G|American Homes 4 Rent Series G cumulative redeemable perpetual preferred shares of beneficial interest|N|AMHpG|N|100|N|AMH-G
 AMH$H|American Homes 4 Rent Series H cumulative redeemable perpetual Preferred Shares of Beneficial Interest|N|AMHpH|N|100|N|AMH-H
 AMHI|American Beacon Aberdeen Municipal High Income ETF|P|AMHI|Y|100|N|AMHI
+AMIB|Direxion AMZN Defined Income Boost ETF|Z|AMIB|Y|100|N|AMIB
 AMJB|Alerian MLP Index ETN|P|AMJB|Y|100|N|AMJB
 AMKL|Defiance Daily Target 2X Long AMKR ETF|Z|AMKL|Y|100|N|AMKL
 AMKX|Corgi AMKR 2x Daily ETF|Z|AMKX|Y|100|N|AMKX
@@ -701,6 +703,7 @@ BEPC|Brookfield Renewable Corporation Brookfield Renewable Corporation Class A S
 BEPH|Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes|N|BEPH|N|100|N|BEPH
 BEPI|Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes|N|BEPI|N|100|N|BEPI
 BEPJ|Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes|N|BEPJ|N|100|N|BEPJ
+BERK|VistaShares Berkshire Select ETF|P|BERK|Y|100|N|BERK
 BERZ|MicroSectors FANG & Innovation -3x Inverse Leveraged ETN|P|BERZ|Y|100|N|BERZ
 BESF|Bastion Energy ETF|Z|BESF|Y|100|N|BESF
 BESS|Bimergen Energy Corporation Common Stock|A|BESS|N|100|N|BESS
@@ -3705,6 +3708,7 @@ JDIV|JPMorgan Dividend Leaders ETF|P|JDIV|Y|100|N|JDIV
 JDST|Direxion Daily Junior Gold Miners Index Bear 2X ETF|P|JDST|Y|100|N|JDST
 JDVI|John Hancock Disciplined Value International Select ETF|P|JDVI|Y|100|N|JDVI
 JDVL|John Hancock Disciplined Value Select ETF|P|JDVL|Y|100|N|JDVL
+JDVM|John Hancock Disciplined Value Mid Cap Select ETF|P|JDVM|Y|100|N|JDVM
 JEDI|Defiance Drone and Modern Warfare ETF|P|JEDI|Y|100|N|JEDI
 JEF|Jefferies Financial Group Inc. Common Stock|N|JEF|N|100|N|JEF
 JELD|JELD-WEN Holding, Inc. Common Stock|N|JELD|N|100|N|JELD
@@ -3845,6 +3849,7 @@ JXI|iShares Global Utilities ETF|P|JXI|Y|100|N|JXI
 JXN|Jackson Financial Inc. Class A Common Stock |N|JXN|N|100|N|JXN
 JXN$A|Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A|N|JXNpA|N|100|N|JXN-A
 JXX|Janus Henderson Transformational Growth ETF|Z|JXX|Y|100|N|JXX
+KACQ.U|Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant|N|KACQ.U|N|100|N|KACQ=
 KAI|Kadant Inc Common Stock|N|KAI|N|40|N|KAI
 KAIT|KraneShares Asia AI Technology ETF|P|KAIT|Y|100|N|KAIT
 KAMO|Kensington Credit Opportunities ETF|Z|KAMO|Y|100|N|KAMO
@@ -4504,6 +4509,7 @@ MSGE|Madison Square Garden Entertainment Corp. Class A Common Stock|N|MSGE|N|100
 MSGK|MSG Knickerbockers Corp. Class A Common Stock|N|MSGK|N|40|N|MSGK
 MSGR|MSG Rangers Corp. Class A Common Stock|N|MSGR|N|100|N|MSGR
 MSI|Motorola Solutions, Inc. Common Stock|N|MSI|N|40|N|MSI
+MSIB|Direxion MSFT Defined Income Boost ETF|Z|MSIB|Y|100|N|MSIB
 MSIF|MSC Income Fund, Inc. Common Stock|N|MSIF|N|100|N|MSIF
 MSIX|Corgi MSI 2x Daily ETF|Z|MSIX|Y|100|N|MSIX
 MSLC|Morgan Stanley Pathway Large Cap Equity ETF|P|MSLC|Y|100|N|MSLC
@@ -4544,6 +4550,7 @@ MTEST|NYSE Texas, Inc. TEST Common Stock|M|MTEST|N|100|Y|MTEST
 MTG|MGIC Investment Corporation Common Stock|N|MTG|N|100|N|MTG
 MTGP|WisdomTree Mortgage Plus Bond Fund|P|MTGP|Y|100|N|MTGP
 MTH|Meritage Homes Corporation Common Stock|N|MTH|N|100|N|MTH
+MTLX|Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF|P|MTLX|Y|100|N|MTLX
 MTN|Vail Resorts, Inc. Common Stock|N|MTN|N|100|N|MTN
 MTNB|Matinas Biopharma Holdings, Inc. Common Stock|A|MTNB|N|100|N|MTNB
 MTNE|CH4 Natural Solutions Corporation Class A Ordinary Shares|N|MTNE|N|100|N|MTNE
@@ -6523,6 +6530,7 @@ TAFM|AB Tax-Aware Intermediate Municipal ETF|P|TAFM|Y|100|N|TAFM
 TAGG|T. Rowe Price QM U.S. Bond ETF|P|TAGG|Y|100|N|TAGG
 TAGS|Teucrium Agricultural Fund ETV|P|TAGS|Y|100|N|TAGS
 TAIL|Cambria Tail Risk ETF|Z|TAIL|Y|100|N|TAIL
+TAIV|Transamerica International Equity Active ETF|P|TAIV|Y|100|N|TAIV
 TAJX|Corgi India 2x Daily ETF|Z|TAJX|Y|100|N|TAJX
 TAK|Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock)|N|TAK|N|100|N|TAK
 TAL|TAL Education Group American Depositary Shares|N|TAL|N|100|N|TAL
@@ -7444,6 +7452,7 @@ XC|WisdomTree True Emerging Markets Fund|P|XC|Y|100|N|XC
 XCCC|BondBloxx CCC-Rated USD High Yield Corporate Bond ETF|P|XCCC|Y|100|N|XCCC
 XCEM|Columbia EM Core ex-China ETF|P|XCEM|Y|100|N|XCEM
 XCHG|AB US Equity ETF|P|XCHG|Y|100|N|XCHG
+XCLO|PGIM Investment Grade CLO ETF|P|XCLO|Y|100|N|XCLO
 XCOM|Corgi All Commodities 2x Daily ETF|Z|XCOM|Y|100|N|XCOM
 XCOR|FundX ETF|P|XCOR|Y|100|N|XCOR
 XDAT|Franklin Exponential Data ETF|Z|XDAT|Y|100|N|XDAT
@@ -7732,4 +7741,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1215202621:31||||||
+File Creation Time: 1216202614:01||||||
