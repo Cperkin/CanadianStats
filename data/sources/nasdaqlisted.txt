@@ -187,7 +187,7 @@ AHIC|Allspring Short-Term High Income Fund ETF|G|N|N|100|Y|N
 AHMA|Ambitions Enterprise Management Co. L.L.C - Class A Ordinary Shares|S|N|N|100|N|N
 AHYM|Allspring High Yield Municipal Bond Fund ETF|G|N|N|100|Y|N
 AIA|iShares Asia 50 ETF|G|N|N|100|Y|N
-AIAI|AIAI Holdings Corporation - Class A common stock|G|N|E|100|N|N
+AIAI|AIAI Holdings Corporation - Class A common stock|G|N|N|100|N|N
 AIBZ|Bitzero Holdings Inc. - Common Shares|S|N|N|100|N|N
 AICH|China AI ETF|G|N|N|100|Y|N
 AIDX|20/20 Biolabs, Inc. - Common Stock|S|N|D|100|N|N
@@ -286,6 +286,7 @@ AMAN|Amanat Acquisition Corp - Class A Ordinary Shares|S|N|N|100|N|N
 AMAT|Applied Materials, Inc. - Common Stock|Q|N|N|40|N|N
 AMBA|Ambarella, Inc. - Ordinary Shares|Q|N|N|100|N|N
 AMBR|Amber International Holding Limited - American Depositary Shares|G|N|N|100|N|N
+AMBX|Ambros Therapeutics, Inc.  - Common Stock|Q|N|D|100|N|N
 AMCI|AMC Robotics Corporation - Common Stock|S|N|N|100|N|N
 AMCX|AMC Global Media Inc. - Class A Common Stock|Q|N|N|100|N|N
 AMD|Advanced Micro Devices, Inc. - Common Stock|Q|N|N|40|N|N
@@ -407,7 +408,7 @@ ARCLU|ARC Group Acquisition I Corp - Unit|G|N|N|100|N|N
 ARCLW|ARC Group Acquisition I Corp - Warrants|G|N|D|100|N|N
 ARCT|Arcturus Therapeutics Holdings Inc. - Common Stock|G|N|N|100|N|N
 ARDX|Ardelyx, Inc. - Common Stock|G|N|N|100|N|N
-AREC|American Resources Corporation - Class A Common Stock|S|N|E|100|N|N
+AREC|American Resources Corporation - Class A Common Stock|S|N|N|100|N|N
 ARGX|argenx SE - American Depositary Shares|Q|N|N|40|N|N
 ARHS|Arhaus, Inc. - Class A Common Stock|Q|N|N|100|N|N
 ARKO|ARKO Corp. - Common Stock|S|N|N|100|N|N
@@ -710,7 +711,7 @@ BLKB|Blackbaud, Inc. - Common Stock|Q|N|N|100|N|N
 BLLN|BillionToOne, Inc. - Class A common stock|Q|N|N|100|N|N
 BLMN|Bloomin' Brands, Inc. - Common Stock|Q|N|N|100|N|N
 BLNE|Beeline Holdings, Inc. - Common Stock|S|N|D|100|N|N
-BLNK|Blink Energy Co. - Common Stock|S|N|D|100|N|N
+BLNK|Blink Energy Co. - Common Stock|S|N|N|100|N|N
 BLRK|Bluerock Acquisition Corp. - Class A Ordinary Shares|G|N|N|100|N|N
 BLRKU|Bluerock Acquisition Corp. - Units|G|N|N|100|N|N
 BLRKW|Bluerock Acquisition Corp. - Warrants|G|N|N|100|N|N
@@ -960,7 +961,7 @@ CBRS|Cerebras Systems Inc. - Class A Common Stock|Q|N|N|100|N|N
 CBSH|Commerce Bancshares, Inc. - Common Stock|Q|N|N|100|N|N
 CBUS|Cibus, Inc. - Class A Common Stock|S|N|N|100|N|N
 CCAP|Crescent Capital BDC, Inc. - Common Stock|G|N|N|100|N|N
-CCAQ|Collective Acquisition Corp. - Class A ordinary shares|G|N|N|100|N|N
+CCAQ|Collective Acquisition Corp. - Class A ordinary shares|G|N|D|100|N|N
 CCAQU|Collective Acquisition Corp. - Units|G|N|N|100|N|N
 CCAQW|Collective Acquisition Corp. - Warrants|G|N|N|100|N|N
 CCB|Coastal Financial Corporation - Common Stock|Q|N|N|100|N|N
@@ -1542,7 +1543,7 @@ EDIT|Editas Medicine, Inc. - Common Stock|Q|N|N|100|N|N
 EDRY|EuroDry Ltd. - Common Shares|S|N|N|100|N|N
 EDSA|Edesa Biotech, Inc. - Common Shares|S|N|N|100|N|N
 EDTK|Skillful Craftsman Education Technology Limited - Ordinary Share|S|N|N|100|N|N
-EDUC|Educational Development Corporation - Common Stock|G|N|N|100|N|N
+EDUC|Educational Development Corporation - Common Stock|G|N|D|100|N|N
 EEE|CYBER HORNET S&P 500 and Ethereum 75/25 Strategy ETF|G|N|N|100|Y|N
 EEFT|Euronet Worldwide, Inc. - Common Stock|Q|N|N|100|N|N
 EEIQ|EpicQuest Education Group International Limited - Common Stock|S|N|N|100|N|N
@@ -1567,6 +1568,8 @@ EHGO|Eshallgo International Inc - Class A Ordinary Shares|S|N|N|100|N|N
 EHLD|Euroholdings Ltd. - Common Stock|S|N|N|100|N|N
 EHLS|Even Herd Long Short ETF|G|N|N|100|Y|N
 EHTH|eHealth, Inc. - Common Stock|Q|N|D|100|N|N
+EIGQ|EigenQ Holdings, Inc. - Common Stock|G|N|N|100|N|N
+EIGQW|EigenQ Holdings, Inc. - Warrants|S|N|N|100|N|N
 EIKN|Eikon Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
 EJH|E-Home Household Service Holdings Limited - Ordinary shares|S|N|N|100|N|N
 EKG|First Trust Nasdaq Lux Digital Health Solutions ETF|G|N|N|100|Y|N
@@ -1745,7 +1748,6 @@ FBIOP|Fortress Biotech, Inc. - 9.375% Series A Cumulative Redeemable Perpetual P
 FBIZ|First Business Financial Services, Inc. - Common Stock|Q|N|N|100|N|N
 FBL|GraniteShares 2x Long META Daily ETF|G|N|N|100|Y|N
 FBLA|FB Bancorp, Inc. - Common Stock|S|N|N|100|N|N
-FBLG|FibroBiologics, Inc. - Common Stock|S|N|D|100|N|N
 FBLL|Football Manager SPAC Inc. - Class A ordinary shares|S|N|N|100|N|N
 FBLLU|Football Manager SPAC Inc. - Units|S|N|N|100|N|N
 FBLLW|Football Manager SPAC Inc. - Warrants|S|N|N|100|N|N
@@ -2125,6 +2127,7 @@ GLOW|VictoryShares WestEnd Global Equity ETF|G|N|N|100|Y|N
 GLPI|Gaming and Leisure Properties, Inc. - Common Stock|Q|N|N|100|N|N
 GLRE|Greenlight Reinsurance, Ltd. - Class A Ordinary Shares|Q|N|N|100|N|N
 GLSI|Greenwich LifeSciences, Inc. - Common stock|S|N|N|100|N|N
+GLTK|GlobalTech Corporation - Common Stock|S|N|N|100|N|N
 GLUE|Monte Rosa Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
 GLWG|Leverage Shares 2X Long GLW Daily ETF|G|N|N|100|Y|N
 GLXG|Galaxy Payroll Group Limited - Class A Ordinary Shares|S|N|N|100|N|N
@@ -2350,9 +2353,8 @@ HOUR|Hour Loop, Inc. - common stock|S|N|N|100|N|N
 HOVNP|Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock|G|N|N|100|N|N
 HOVR|New Horizon Aircraft Ltd. - Class A Ordinary Shares|S|N|N|100|N|N
 HOVRW|New Horizon Aircraft Ltd. - Warrant|S|N|N|100|N|N
-HOWL|Werewolf Therapeutics, Inc. - Common Stock|S|N|D|100|N|N
 HOYY|GraniteShares YieldBOOST HOOD ETF|G|N|N|100|Y|N
-HPAI|Helport AI Limited - Ordinary Shares|S|N|D|100|N|N
+HPAI|Helport AI Limited - Ordinary Shares|S|N|N|100|N|N
 HPAIW|Helport AI Limited - Warrants|S|N|N|100|N|N
 HPK|HighPeak Energy, Inc. - Common Stock|G|N|N|100|N|N
 HQ|Horizon Quantum Holdings Ltd. - Class A Ordinary Shares|S|N|N|100|N|N
@@ -2372,10 +2374,10 @@ HSDT|Solana Company - Class A Common Stock|S|N|N|100|N|N
 HSIC|Henry Schein, Inc. - Common Stock|Q|N|N|100|N|N
 HST|Host Hotels & Resorts, Inc. - Common Stock|Q|N|N|100|N|N
 HSTM|HealthStream, Inc. - Common Stock|Q|N|N|100|N|N
-HTCO|High-Trend International Group - Class A Ordinary Shares|S|N|N|100|N|N
 HTCR|Heartcore Enterprises, Inc. - Common Stock|S|N|N|100|N|N
 HTFL|Heartflow, Inc. - Common Stock|Q|N|N|100|N|N
 HTHT|H World Group Limited - American Depositary Shares|Q|N|N|100|N|N
+HTI|High-Trend International Group - Class A Ordinary Shares|S|N|N|100|N|N
 HTLD|Heartland Express, Inc. - Common Stock|Q|N|N|100|N|N
 HTLM|HomesToLife Ltd - Ordinary Shares|S|N|N|100|N|N
 HTO|H2O America  - Common Stock|Q|N|N|100|N|N
@@ -2729,7 +2731,7 @@ JSM|Navient LLC - 6% Senior Notes due December 15, 2043|Q|N|N|100|N|N
 JSMD|Janus Henderson Small/Mid Cap Growth Alpha ETF|G|N|N|100|Y|N
 JSML|Janus Henderson Small Cap Growth Alpha ETF|G|N|N|100|Y|N
 JSPR|Jasper Therapeutics, Inc. - Class A Common Stock|S|N|N|100|N|N
-JTAI|Jet.AI Inc. - Common Stock|S|N|N|100|N|N
+JTAI|Jet.AI Inc. - Common Stock|S|N|D|100|N|N
 JTEK|JPMorgan U.S. Tech Leaders ETF|G|N|N|100|Y|N
 JTTT|JATT III Acquisition Corp - Ordinary Shares|S|N|N|100|N|N
 JUNS|Jupiter Neurosciences, Inc. - Common Stock|S|N|D|100|N|N
@@ -2781,8 +2783,8 @@ KIDZ|KIDZ AI Inc. - Class B Common Stock|S|N|N|100|N|N
 KIDZW|KIDZ AI Inc. - Warrants|S|N|N|100|N|N
 KINS|Kingstone Companies, Inc - Common Stock|S|N|N|100|N|N
 KIQQ|KraneShares InspereX Nasdaq Dynamic Buffered High Income Index ETF|G|N|N|100|Y|N
-KITT|Nauticus Robotics, Inc. - Common stock|S|N|N|100|N|N
-KITTW|Nauticus Robotics, Inc. - Warrant|S|N|N|100|N|N
+KITT|Nauticus Robotics, Inc. - Common stock|S|N|D|100|N|N
+KITTW|Nauticus Robotics, Inc. - Warrant|S|N|D|100|N|N
 KLAC|KLA Corporation  - Common Stock|Q|N|N|100|N|N
 KLAG|Leverage Shares 2x Long KLAC Daily ETF|G|N|N|100|Y|N
 KLIC|Kulicke and Soffa Industries, Inc. - Common Stock|Q|N|N|100|N|N
@@ -3509,9 +3511,9 @@ NTRS|Northern Trust Corporation - Common Stock|Q|N|N|100|N|N
 NTRSO|Northern Trust Corporation - Depositary Shares Each Representing a 1/1,000th Interest in a Share of Series E Non-Cumulative Perpetual Preferred Stock|Q|N|N|100|N|N
 NTSK|Netskope, Inc. - Class A Common Stock|Q|N|N|100|N|N
 NTWK|NETSOL Technologies Inc. - Common Stock|S|N|N|100|N|N
-NTWO|Newbury Street II Acquisition Corp - Class A Ordinary Shares|G|N|N|100|N|N
-NTWOU|Newbury Street II Acquisition Corp - Unit|G|N|N|100|N|N
-NTWOW|Newbury Street II Acquisition Corp - Warrant|G|N|N|100|N|N
+NTWO|Newbury Street II Acquisition Corp - Class A Ordinary Shares|G|N|D|100|N|N
+NTWOU|Newbury Street II Acquisition Corp - Unit|G|N|D|100|N|N
+NTWOW|Newbury Street II Acquisition Corp - Warrant|G|N|D|100|N|N
 NUAI|New Era Energy & Digital, Inc. - Common Stock|G|N|N|100|N|N
 NUAIW|New Era Energy & Digital, Inc. - Warrants|S|N|N|100|N|N
 NUCL|Eagle Nuclear Energy Corp. - Common stock|S|N|N|100|N|N
@@ -4350,7 +4352,6 @@ RVSNW|Rail Vision Ltd. - Warrant|S|N|N|100|N|N
 RW|Rainwater Equity ETF|G|N|N|100|Y|N
 RWAY|Runway Growth Finance Corp. - Common Stock|Q|N|N|100|N|N
 RWAYI|Runway Growth Finance Corp. - 7.25% Notes due 2031|Q|N|N|100|N|N
-RWAYL|Runway Growth Finance Corp. - 7.50% Notes due 2027|Q|N|N|100|N|N
 RWAYM|Runway Growth Finance Corp. - 7.75% Notes Due 2031|Q|N|N|100|N|N
 RWIN|Rayliant NxtGen Multifactor International Equity ETF|G|N|N|100|Y|N
 RXRX|Recursion Pharmaceuticals, Inc. - Class A Common Stock|Q|N|N|100|N|N
@@ -4476,7 +4477,7 @@ SGA|Saga Communications, Inc. - Class A Common Stock|G|N|N|100|N|N
 SGC|Superior Group of Companies, Inc. - Common Stock|G|N|N|100|N|N
 SGHT|Sight Sciences, Inc. - Common Stock|Q|N|N|100|N|N
 SGLD|Scorpio Gold Corporation - Common Stock|S|N|N|100|N|N
-SGLY|Compower Ltd. - Common Stock|S|N|D|100|N|N
+SGLY|Compower Ltd. - Common Stock|S|N|N|100|N|N
 SGML|Sigma Lithium Corporation - common shares|S|N|N|100|N|N
 SGMT|Sagimet Biosciences Inc. - Series A Common Stock|G|N|N|100|N|N
 SGP|SpyGlass Pharma, Inc. - Common Stock|Q|N|N|100|N|N
@@ -4538,7 +4539,7 @@ SKYW|SkyWest, Inc. - Common Stock|Q|N|N|100|N|N
 SKYX|SKYX Platforms Corp. - Common Stock|S|N|D|100|N|N
 SKYY|First Trust Cloud Computing ETF|G|N|N|100|Y|N
 SLAB|Silicon Laboratories, Inc. - Common Stock|Q|N|N|100|N|N
-SLBT|SL Science Holding Limited - Ordinary Shares|G|N|N|100|N|N
+SLBT|SL Science Holding Limited - Class A Ordinary Shares|G|N|D|100|N|N
 SLDB|Solid Biosciences Inc. - Common Stock|Q|N|N|100|N|N
 SLDE|Slide Insurance Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 SLDP|Solid Power, Inc. - Class A Common Stock|Q|N|N|100|N|N
@@ -4579,7 +4580,6 @@ SMRI|Bushido Capital US Equity ETF|G|N|N|100|Y|N
 SMSI|Smith Micro Software, Inc. - Common Stock|S|N|N|100|N|N
 SMST|Defiance Daily Target 2x Short MSTR ETF|G|N|N|100|Y|N
 SMTC|Semtech Corporation - Common Stock|Q|N|N|100|N|N
-SMTI|Sanara MedTech Inc. - Common Stock|S|N|N|100|N|N
 SMTK|SmartKem, Inc. - Common Stock|S|N|N|100|N|N
 SMX|SMX (Security Matters) Public Limited Company - Ordinary Shares|S|N|N|100|N|N
 SMXT|Solarmax Technology Inc. - Common Stock|S|N|N|100|N|N
@@ -4740,9 +4740,6 @@ SUSB|iShares ESG Aware 1-5 Year USD Corporate Bond ETF|G|N|N|100|Y|N
 SUSC|iShares ESG Aware USD Corporate Bond ETF|G|N|N|100|Y|N
 SUSL|iShares ESG MSCI USA Leaders ETF|G|N|N|100|Y|N
 SVA|Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)|Q|N|N|100|N|N
-SVAQ|Silicon Valley Acquisition Corp. - Class A Ordinary Shares|G|N|N|100|N|N
-SVAQU|Silicon Valley Acquisition Corp. - Units|G|N|N|100|N|N
-SVAQW|Silicon Valley Acquisition Corp. - Warrants|G|N|N|100|N|N
 SVC|Service Properties Trust - Common Shares of Beneficial Interest|Q|N|N|100|N|N
 SVCC|Stellar V Capital Corp. - Class A Ordinary Shares|G|N|N|100|N|N
 SVCCU|Stellar V Capital Corp. - Unit|G|N|N|100|N|N
@@ -5153,7 +5150,7 @@ UTWO|US Treasury 2 Year Note ETF|G|N|N|100|Y|N
 UTWY|US Treasury 20 Year Bond ETF|G|N|N|100|Y|N
 UUUG|Leverage Shares 2X Long UUUU Daily ETF|G|N|N|100|Y|N
 UVSP|Univest Financial Corporation - Common Stock|Q|N|N|100|N|N
-UXIN|Uxin Limited - American Depositary Shares|Q|N|N|100|N|N
+UXIN|Uxin Limited - American Depositary Shares|Q|N|D|100|N|N
 UYLD|Angel Oak UltraShort Income ETF|G|N|N|100|Y|N
 UYSC|UY Scuti Acquisition Corp. - Ordinary Shares|S|N|N|100|N|N
 UYSCR|UY Scuti Acquisition Corp. - Rights|S|N|N|100|N|N
@@ -5271,7 +5268,6 @@ VRDN|Viridian Therapeutics, Inc.  - Common Stock|S|N|N|100|N|N
 VREX|Varex Imaging Corporation - Common Stock|Q|N|N|100|N|N
 VRIG|Invesco Variable Rate Investment Grade ETF|G|N|N|100|Y|N
 VRM|Vroom, Inc. - Common Stock|G|N|N|100|N|N
-VRNS|Varonis Systems, Inc. - Common Stock|Q|N|N|100|N|N
 VRRM|Verra Mobility Corporation - Class A Common Stock|S|N|N|100|N|N
 VRSA|Versa Bancorp - Common Stock|Q|N|N|100|N|N
 VRSK|Verisk Analytics, Inc. - Common Stock|Q|N|N|100|N|N
@@ -5584,4 +5580,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1228202615:41|||||||
+File Creation Time: 1229202612:11|||||||
