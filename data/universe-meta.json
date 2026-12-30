@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-12-29T18:49:02.046Z",
+  "lastUpdatedAt": "2026-12-30T18:25:48.381Z",
   "mode": "full-source-build",
   "notes": "Universe generated from local source files under data/sources/.",
   "sources": [
@@ -8,9 +8,9 @@
     "tsx-listed.csv"
   ],
   "counts": {
-    "NASDAQ": 3437,
-    "NYSE": 2105,
+    "NASDAQ": 3434,
+    "NYSE": 2104,
     "TSX": 762,
-    "total": 6304
+    "total": 6300
   }
 }

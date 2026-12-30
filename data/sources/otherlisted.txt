@@ -221,7 +221,6 @@ AJAN|Innovator Equity Defined Protection ETF - 2 Yr to January 2028|Z|AJAN|Y|100
 AJG|Arthur J. Gallagher & Co. Common Stock|N|AJG|N|100|N|AJG
 AJUL|Innovator Equity Defined Protection ETF - 2 Yr to July 2026|Z|AJUL|Y|100|N|AJUL
 AKA|a.k.a. Brands Holding Corp. Common Stock|N|AKA|N|100|N|AKA
-AKAF|The Frontier Economic Fund|N|AKAF|Y|100|N|AKAF
 AKAL|T-REX 2X Long AKAM Daily Target ETF|Z|AKAL|Y|100|N|AKAL
 AKO.A|Embotelladora Andina S.A. Common Stock|N|AKO.A|N|100|N|AKO.A
 AKO.B|Embotelladora Andina S.A. Common Stock|N|AKO.B|N|100|N|AKO.B
@@ -4099,7 +4098,6 @@ LOAR|Loar Holdings Inc. Common Stock|N|LOAR|N|100|N|LOAR
 LOB|Live Oak Bancshares, Inc. Common Stock|N|LOB|N|100|N|LOB
 LOB$A|Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock|N|LOBpA|N|100|N|LOB-A
 LOB$B|Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Stock|N|LOBpB|N|100|N|LOB-B
-LOCL|Local Bounti Corporation Common Stock|N|LOCL|N|100|N|LOCL
 LOCT|Innovator Premium Income 15 Buffer ETF - October|Z|LOCT|Y|100|N|LOCT
 LODE|Comstock Inc. Common Stock|A|LODE|N|100|N|LODE
 LODI|AAM SLC Low Duration Income ETF|P|LODI|Y|100|N|LODI
@@ -4799,6 +4797,7 @@ NSRX|Nasus Pharma Ltd. Ordinary Shares|A|NSRX|N|100|N|NSRX
 NSTR|NorthStar Earth & Space Enterprises, Inc. Common Shares|A|NSTR|N|100|N|NSTR
 NSTR.W|NorthStar Earth & Space Enterprises, Inc. Warrants|A|NSTR.WS|N|100|N|NSTR+
 NTB|Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares|N|NTB|N|100|N|NTB
+NTEN|ALPS N10 Growth Momentum & Profitability ETF|P|NTEN|Y|100|N|NTEN
 NTEST|NYSE Tick Pilot Test Sym-Control|N|NTEST|N|100|Y|NTEST
 NTEST.A|NYSE Tick Pilot Test Sym-G1|N|NTEST.A|N|100|Y|NTEST.A
 NTEST.B|NYSE Tick Pilot Test Sym-G2|N|NTEST.B|N|100|Y|NTEST.B
@@ -5931,7 +5930,6 @@ SBXE.W|SilverBox Corp V Redeemable warrants, each whole warrant exercisable for 
 SCAP|Infrastructure Capital Small Cap Income ETF|P|SCAP|Y|100|N|SCAP
 SCAU|Corgi U.S. Small-Cap 15% Structured Buffer ETF - August Series|Z|SCAU|Y|100|N|SCAU
 SCC|ProShares UltraShort Consumer Discretionary|P|SCC|Y|100|N|SCC
-SCCD|Sachem Capital Corp. 6.00% Notes due 2026|A|SCCD|N|100|N|SCCD
 SCCE|Sachem Capital Corp. 6.00% Notes due 2027|A|SCCE|N|100|N|SCCE
 SCCF|Sachem Capital Corp. 7.125% Notes due 2027|A|SCCF|N|100|N|SCCF
 SCCG|Sachem Capital Corp. 8.00% Notes due 2027|A|SCCG|N|100|N|SCCG
@@ -6527,6 +6525,7 @@ TAXX|BondBloxx IR+M Tax-Aware Short Duration ETF|P|TAXX|Y|100|N|TAXX
 TBB|AT&T Inc. 5.350% Global Notes due 2066|N|TBB|N|100|N|TBB
 TBBB|BBB Foods Inc. Class A Common Shares|N|TBBB|N|100|N|TBBB
 TBF|ProShares Short 20+ Year Treasury|P|TBF|Y|100|N|TBF
+TBFB|The Brinsmere Fund - Balanced ETF|P|TBFB|Y|100|N|TBFB
 TBFC|The Brinsmere Fund  Conservative ETF|P|TBFC|Y|100|N|TBFC
 TBFG|The Brinsmere Fund Growth ETF|P|TBFG|Y|100|N|TBFG
 TBG|TBG Dividend Focus ETF|P|TBG|Y|100|N|TBG
@@ -7718,4 +7717,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1229202612:11||||||
+File Creation Time: 1230202612:11||||||
