@@ -248,7 +248,7 @@ ALIL|Argent Focused Small Cap ETF|G|N|N|100|Y|N
 ALKS|Alkermes plc - Ordinary Shares|Q|N|N|100|N|N
 ALKT|Alkami Technology, Inc. - Common Stock|Q|N|N|100|N|N
 ALLO|Allogene Therapeutics, Inc. - Common Stock|Q|N|N|100|N|N
-ALLR|Allarity Therapeutics, Inc. - Common stock|S|N|N|100|N|N
+ALLR|Allarity Therapeutics, Inc. - Common stock|S|N|D|100|N|N
 ALLT|Allot Ltd. - Ordinary Shares|Q|N|N|100|N|N
 ALLW|State Street Bridgewater All Weather ETF|G|N|N|100|Y|N
 ALM|Almonty Industries Inc. - Common Shares|S|N|N|100|N|N
@@ -856,7 +856,7 @@ BSVO|EA Bridgeway Omni Small-Cap Value ETF|G|N|N|100|Y|N
 BSY|Bentley Systems, Incorporated - Class B Common Stock|Q|N|N|100|N|N
 BTBD|BT Brands, Inc. - Common Stock|S|N|N|100|N|N
 BTBT|Bit Digital, Inc. - Ordinary Share|S|N|D|100|N|N
-BTCS|BTCS Inc. - Common Stock|S|N|N|100|N|N
+BTCS|BTCS Inc. - Common Stock|S|N|D|100|N|N
 BTCT|BTC Digital Ltd. - Ordinary Shares|S|N|D|100|N|N
 BTDL|GraniteShares 2x Long BTDR Daily ETF|G|N|N|100|Y|N
 BTDR|Bitdeer Technologies Group - Ordinary Shares|S|N|N|100|N|N
@@ -1348,8 +1348,8 @@ DAAQ|Digital Asset Acquisition Corp. - Class A Ordinary shares|G|N|N|100|N|N
 DAAQU|Digital Asset Acquisition Corp. - Units|G|N|N|100|N|N
 DAAQW|Digital Asset Acquisition Corp. - Warrant|G|N|N|100|N|N
 DADS|Digital Asset Debt Strategy ETF|G|N|N|100|Y|N
-DAIC|CID HoldCo, Inc. - Common Stock|S|N|H|100|N|N
-DAICW|CID HoldCo, Inc. - Warrants|S|N|H|100|N|N
+DAIC|CID HoldCo, Inc. - Common Stock|S|N|N|100|N|N
+DAICW|CID HoldCo, Inc. - Warrants|S|N|N|100|N|N
 DAIO|Data I/O Corporation - Common Stock|S|N|N|100|N|N
 DAK|Dakota Active Equity ETF|G|N|N|100|Y|N
 DAKT|Daktronics, Inc. - Common Stock|Q|N|N|100|N|N
@@ -1534,7 +1534,7 @@ ECHX|Leverage Shares 2X Long ECHO Daily ETF|G|N|N|100|Y|N
 ECOR|electroCore, Inc. - Common Stock|S|N|N|100|N|N
 ECOW|Pacer Emerging Markets Cash Cows 100 ETF|G|N|N|100|Y|N
 ECPG|Encore Capital Group Inc - Common Stock|Q|N|N|100|N|N
-ECX|ECARX Holdings Inc. - Class A Ordinary shares|G|N|N|100|N|N
+ECX|ECARX Holdings Inc. - Class A Ordinary shares|G|N|D|100|N|N
 ECXWW|ECARX Holdings Inc. - Warrants|S|N|N|100|N|N
 EDBL|Edible Garden AG Incorporated - Common Stock|S|N|N|100|N|N
 EDBLW|Edible Garden AG Incorporated - Warrant|S|N|N|100|N|N
@@ -1891,7 +1891,7 @@ FMBH|First Mid Bancshares, Inc. - Common Stock|G|N|N|100|N|N
 FMFC|Kandal M Venture Limited - Class A ordinary Shares|S|N|D|100|N|N
 FMHI|First Trust Municipal High Income ETF|G|N|N|100|Y|N
 FMNB|Farmers National Banc Corp. - Common Stock|S|N|N|100|N|N
-FMND|Formind Group Inc. - Class A Ordinary Shares|S|N|D|100|N|N
+FMND|Formind Group Inc. - Class A Ordinary Shares|S|N|N|100|N|N
 FMST|Foremost Clean Energy Ltd. - Common Shares|S|N|D|100|N|N
 FMSTW|Foremost Clean Energy Ltd. - Warrant|S|N|N|100|N|N
 FMTM|MarketDesk Focused U.S. Momentum ETF|G|N|N|100|Y|N
@@ -2135,7 +2135,7 @@ GLXY|Galaxy Digital Inc. - Class A common stock|Q|N|N|100|N|N
 GM|General Motors Company - Common Stock|Q|N|N|100|N|N
 GMAB|Genmab A/S - American Depositary Shares|Q|N|N|100|N|N
 GMEX|GMEX ROBOTICS CORPORATION - Class A Ordinary Shares|S|N|N|100|N|N
-GMHS|Gamehaus Holdings Inc. - Class A Ordinary Shares|S|N|D|100|N|N
+GMHS|Gamehaus Holdings Inc. - Class A Ordinary Shares|S|N|N|100|N|N
 GMM|Global Mofy AI Limited  - Class A Ordinary Shares|S|N|N|100|N|N
 GNLN|Greenlane Holdings, Inc. - Class A Common Stock|S|N|N|100|N|N
 GNLX|Genelux Corporation - Common Stock|S|N|N|100|N|N
@@ -2783,8 +2783,8 @@ KIDZ|KIDZ AI Inc. - Class B Common Stock|S|N|N|100|N|N
 KIDZW|KIDZ AI Inc. - Warrants|S|N|N|100|N|N
 KINS|Kingstone Companies, Inc - Common Stock|S|N|N|100|N|N
 KIQQ|KraneShares InspereX Nasdaq Dynamic Buffered High Income Index ETF|G|N|N|100|Y|N
-KITT|Nauticus Robotics, Inc. - Common stock|S|N|D|100|N|N
-KITTW|Nauticus Robotics, Inc. - Warrant|S|N|D|100|N|N
+KITT|Nauticus Robotics, Inc. - Common stock|S|N|N|100|N|N
+KITTW|Nauticus Robotics, Inc. - Warrant|S|N|N|100|N|N
 KLAC|KLA Corporation  - Common Stock|Q|N|N|100|N|N
 KLAG|Leverage Shares 2x Long KLAC Daily ETF|G|N|N|100|Y|N
 KLIC|Kulicke and Soffa Industries, Inc. - Common Stock|Q|N|N|100|N|N
@@ -2863,7 +2863,7 @@ LCCC|Lakeshore Acquisition III Corp. - Ordinary Shares|S|N|N|100|N|N
 LCCCR|Lakeshore Acquisition III Corp. - Rights|S|N|N|100|N|N
 LCCCU|Lakeshore Acquisition III Corp. - Unit|S|N|N|100|N|N
 LCDS|JPMorgan Fundamental Data Science Large Core ETF|G|N|N|100|Y|N
-LCFY|Locafy Limited - Ordinary Share|S|N|N|100|N|N
+LCFY|Locafy Limited - Ordinary Share|S|N|D|100|N|N
 LCFYW|Locafy Limited - Warrant|S|N|N|100|N|N
 LCID|Lucid Group, Inc. - Common Stock|Q|N|N|100|N|N
 LCNB|LCNB Corporation - Common Stock|S|N|N|100|N|N
@@ -2900,6 +2900,7 @@ LFUS|Littelfuse, Inc. - Common Stock|Q|N|N|40|N|N
 LFVN|Lifevantage Corporation - Common Stock|S|N|N|100|N|N
 LFWD|Lifeward Ltd. - Ordinary Shares|S|N|N|100|N|N
 LGCL|Lucas GC Limited - Class A Ordinary Shares|S|N|N|100|N|N
+LGCY|Legacy Education Inc. - Common Stock|G|N|N|100|N|N
 LGDS|JPMorgan Fundamental Data Science Large Growth ETF|G|N|N|100|Y|N
 LGHL|Lion Group Holding Ltd. - American Depositary Share|S|N|N|100|N|N
 LGIH|LGI Homes, Inc. - Common Stock|Q|N|N|100|N|N
@@ -2932,7 +2933,7 @@ LIQT|LiqTech International, Inc. - Common Stock|S|N|D|100|N|N
 LIS|LIS Technologies Inc. - Common Stock|S|N|N|100|N|N
 LITE|Lumentum Holdings Inc. - Common Stock|Q|N|N|40|N|N
 LITP|Sprott Lithium Miners ETF|G|N|N|100|Y|N
-LITS|Lite Strategy, Inc. - Common Stock|S|N|N|100|N|N
+LITS|Lite Strategy, Inc. - Common Stock|S|N|D|100|N|N
 LIVE|Live Ventures Incorporated - Common Stock|S|N|N|100|N|N
 LIVN|LivaNova PLC - Ordinary Shares|Q|N|N|100|N|N
 LKFN|Lakeland Financial Corporation - Common Stock|Q|N|N|100|N|N
@@ -4154,7 +4155,7 @@ RAA|SMI 3Fourteen REAL Asset Allocation ETF|G|N|N|100|Y|N
 RACD|Research Alliance Corporation IV - Class A Ordinary Shares|S|N|N|100|N|N
 RACV|Research Alliance Corporation V - Ordinary Shares|S|N|N|100|N|N
 RADD|AB US Research Advanced ETF|G|N|N|100|Y|N
-RADX|Radiopharm Theranostics Limited - American Depositary Shares|S|N|N|100|N|N
+RADX|Radiopharm Theranostics Limited - American Depositary Shares|S|N|D|100|N|N
 RAIL|Freightcar America, Inc. - Common Stock|Q|N|N|100|N|N
 RAIN|Rain Enhancement Technologies Holdco, Inc. - Class A Common Stock|S|N|D|100|N|N
 RAINW|Rain Enhancement Technologies Holdco, Inc. - Warrants|S|N|D|100|N|N
@@ -4540,7 +4541,7 @@ SLDB|Solid Biosciences Inc. - Common Stock|Q|N|N|100|N|N
 SLDE|Slide Insurance Holdings, Inc. - Common Stock|Q|N|N|100|N|N
 SLDP|Solid Power, Inc. - Class A Common Stock|Q|N|N|100|N|N
 SLGB|Smart Logistics Global Limited - Class A Ordinary Shares|S|N|D|100|N|N
-SLGL|Sol-Gel Technologies Ltd. - Ordinary Shares|S|N|N|100|N|N
+SLGL|Sol-Gel Therapeutics Ltd. - Ordinary Shares|S|N|N|100|N|N
 SLM|SLM Corporation - Common Stock|Q|N|N|100|N|N
 SLMBP|SLM Corporation - Floating Rate Non-Cumulative Preferred Stock, Series B|Q|N|N|100|N|N
 SLMT|Solmate Infrastructure Public Limited Company - Class B Ordinary Shares|S|N|N|100|N|N
@@ -4719,7 +4720,7 @@ STRZ|Starz Entertainment Corp. - Common Shares|Q|N|N|100|N|N
 STTK|Shattuck Labs, Inc. - Common Stock|Q|N|N|100|N|N
 STX|Seagate Technology Holdings PLC - Ordinary Shares (Ireland)|Q|N|N|40|N|N
 SUGP|SU Group Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
-SUIG|Sui Group Holdings Limited - Common Stock|S|N|N|100|N|N
+SUIG|Sui Group Holdings Limited - Common Stock|S|N|D|100|N|N
 SUIS|Canary Staked SUI ETF|G|N|N|100|Y|N
 SUJA|Suja Life, Inc. - Class A Common Stock|Q|N|N|100|N|N
 SUMA|SUMA Acquisition Corporation - Class A Ordinary Shares|G|N|N|100|N|N
@@ -5576,4 +5577,4 @@ ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares|S|N|N|100|N
 ZYME|Zymeworks Inc. - Common Stock|Q|N|N|100|N|N
 ZYMX|JBDI Holdings Limited - Class A Ordinary Shares|S|N|N|100|N|N
 ZYN|PTL LTD - Class A Ordinary Shares|S|N|N|100|N|N
-File Creation Time: 1230202612:11|||||||
+File Creation Time: 1231202612:11|||||||
